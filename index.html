@@ -1,0 +1,37 @@
+import java.util.scanner;
+class InstagramUser{
+boolean isFollowing;
+boolean isPriviteAccount;
+boolean isCloseFriend;
+
+public void viewsStory(boolean isFollowing,boolean isPriviteAccount,boolean isCloseFriend){
+
+this.isFollowing=isFollowing;
+this.isPriviteAccount=isPriviteAccount;
+this.isCloseFriend=isCloseFriend;
+
+
+if(isFollowing==true && isPriviteAccount==false){
+
+System.out.println("you can see my story  :");
+
+}else if( isPriviteAccount==true && isCloseFriend==true){
+System.out.println("you can see my story  :");
+}
+else{
+ 
+   System.out.println("Don't see my story : ")
+}
+}
+public static void main(String []agrs){
+Scanner sc=new Scanner(System.in);
+InstagramUser user=new InstagramUser();
+System.out.println("you following or not  :");
+boolean isFollowing =sc.nextBoolean();
+System.out.println("you account privite or not  :");
+boolean isPriviteAccount=sc.nextBoolean();
+System.out.println("He is close friend  or not  :");
+boolean isCloseFriend =sc.nextBoolean();
+user.viewsStory(isFollowing,isPriviteAccount,isCloseFriend);
+}
+}
